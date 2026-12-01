@@ -37,7 +37,7 @@ Total: **82,682** lines of code across **1006** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 71,525 · **Forks**: 9,133 · **Open issues**: 993 · **Contributors**: 113
+- **Stars**: 71,545 · **Forks**: 9,139 · **Open issues**: 993 · **Contributors**: 113
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **82,682** lines of code across **1006** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 34 | 0 | 12 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 44 | 0 | 14 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 54 | 6 | 15 | 0 |
-| last180d | 2026-06-03 | 0 | 0 | 72 | 41 | 15 | 0 |
-| 360d | 2025-12-05 | 0 | 0 | 111 | 99 | 15 | 0 |
-| last720d | 2024-12-10 | 1 | 30 | 135 | 262 | 15 | 169 |
+| 30d | 2026-11-01 | 0 | 0 | 33 | 0 | 10 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 44 | 0 | 14 | 0 |
+| 90d | 2026-09-02 | 0 | 0 | 54 | 6 | 15 | 0 |
+| last180d | 2026-06-04 | 0 | 0 | 72 | 41 | 15 | 0 |
+| 360d | 2025-12-06 | 0 | 0 | 111 | 99 | 15 | 0 |
+| last720d | 2024-12-11 | 1 | 30 | 134 | 262 | 15 | 169 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for MetaGPT lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:35:56Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:45:16Z._
