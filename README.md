@@ -37,22 +37,22 @@ Total: **82,682** lines of code across **1006** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 71,578 · **Forks**: 9,148 · **Open issues**: 994 · **Contributors**: 113
+- **Stars**: 71,593 · **Forks**: 9,146 · **Open issues**: 994 · **Contributors**: 113
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 673 · **Open PRs**: 159 · **Closed issues**: 978 · **Open issues**: 16 · **Commits**: 6367
+- **Releases**: 22 · **Merged PRs**: 673 · **Open PRs**: 160 · **Closed issues**: 978 · **Open issues**: 16 · **Commits**: 6367
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 29 | 0 | 9 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 49 | 0 | 15 | 0 |
-| 90d | 2026-09-07 | 0 | 0 | 59 | 6 | 16 | 0 |
-| last180d | 2026-06-09 | 0 | 0 | 77 | 38 | 16 | 0 |
-| 360d | 2025-12-11 | 0 | 0 | 116 | 98 | 16 | 0 |
-| last720d | 2024-12-16 | 1 | 29 | 138 | 258 | 16 | 169 |
+| 30d | 2026-11-08 | 0 | 0 | 30 | 0 | 9 | 0 |
+| last60d | 2026-10-09 | 0 | 0 | 48 | 0 | 15 | 0 |
+| 90d | 2026-09-09 | 0 | 0 | 61 | 5 | 16 | 0 |
+| last180d | 2026-06-11 | 0 | 0 | 78 | 38 | 16 | 0 |
+| 360d | 2025-12-13 | 0 | 0 | 117 | 98 | 16 | 0 |
+| last720d | 2024-12-18 | 1 | 29 | 139 | 256 | 16 | 167 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for MetaGPT lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:43:24Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:15:25Z._
